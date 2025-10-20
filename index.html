@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Prestige Academy</h1>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#admissions">Admissions</a></li>
+                    <li><a href="#staff">Staff</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Welcome to Prestige Academy</h2>
+            <p>Empowering students for a brighter future.</p>
+            <a href="#admissions" class="btn">Apply Now</a>
+        </div>
+    </section>
+
+    <main>
+        <section id="about" class="container">
+            <h2>About Us</h2>
+            <p>Prestige Academy is a leading institution committed to academic excellence, innovation, and holistic development. Our mission is to nurture young minds and prepare them for global challenges.</p>
+        </section>
+
+        <section id="admissions" class="container">
+            <h2>Admissions</h2>
+            <ul>
+                <li>Online Application</li>
+                <li>Entrance Exam</li>
+                <li>Interview</li>
+                <li>Scholarships Available</li>
+            </ul>
+            <a href="#contact" class="btn">Contact Admissions</a>
+        </section>
+
+        <section id="staff" class="container">
+            <h2>Our Staff</h2>
+            <div class="staff-list">
+                <div class="staff-member">
+                    <img src="assets/principal.jpg" alt="Principal">
+                    <h3>Dr. Jane Smith</h3>
+                    <p>Principal</p>
+                </div>
+                <div class="staff-member">
+                    <img src="assets/teacher1.jpg" alt="Math Teacher">
+                    <h3>Mr. John Doe</h3>
+                    <p>Math Teacher</p>
+                </div>
+                <div class="staff-member">
+                    <img src="assets/teacher2.jpg" alt="Science Teacher">
+                    <h3>Ms. Emily Brown</h3>
+                    <p>Science Teacher</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <img src="assets/gallery1.jpg" alt="Event 1">
+                <img src="assets/gallery2.jpg" alt="Event 2">
+                <img src="assets/gallery3.jpg" alt="Event 3">
+                <img src="assets/gallery4.jpg" alt="Event 4">
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Send Message</button>
+                <p id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Prestige Academy. All rights reserved.</p>
+            <div class="socials">
+                <a href="#"><img src="assets/facebook.png" alt="Facebook"></a>
+                <a href="#"><img src="assets/twitter.png" alt="Twitter"></a>
+                <a href="#"><img src="assets/instagram.png" alt="Instagram"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    color: #222;
+}
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 20px 0;
+}
+header h1 {
+    margin: 0;
+    display: inline-block;
+}
+nav {
+    float: right;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: inline-block;
+    margin-left: 20px;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+#hero {
+    background: url('../assets/hero.jpg') center/cover no-repeat;
+    color: #fff;
+    padding: 80px 0;
+    text-align: center;
+}
+#hero .btn {
+    background: #e67e22;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1em;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+    transition: background 0.3s;
+}
+#hero .btn:hover {
+    background: #d35400;
+}
+section {
+    margin: 40px 0;
+}
+.staff-list {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.staff-member {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+}
+.staff-member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+.gallery-grid img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    max-width: 400px;
+}
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+form input, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+form button {
+    margin-top: 15px;
+    background: #2980b9;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+form button:hover {
+    background: #1c5980;
+}
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 25px 0 10px 0;
+    margin-top: 40px;
+}
+footer .socials img {
+    width: 28px;
+    margin: 0 8px;
+    vertical-align: middle;
+}
+@media (max-width: 700px) {
+    .staff-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    .container {
+        width: 98%;
+    }
+}
+</body>
+</html>
+</head>
+<body>
+    
+</body>
+</html>
